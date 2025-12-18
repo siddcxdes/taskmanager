@@ -1,0 +1,11 @@
+This is a test document.
+
+It has multiple paragraphs to demonstrate how
+our document loader works.
+
+Key points:
+- Point one: Testing is important
+- Point two: Documents come in many formats
+- Point three: We need to handle them all
+
+The end of the test document.
